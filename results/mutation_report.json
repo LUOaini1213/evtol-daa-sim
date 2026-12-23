@@ -15,8 +15,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 3 passed in 0.42s",
-   "seconds": 1.03,
+   "summary": "1 failed, 3 passed in 0.70s",
+   "seconds": 1.75,
    "junit": "mutation_evidence/mutant_000/pytest.xml",
    "log": "mutation_evidence/mutant_000/pytest.log",
    "build_log": "mutation_evidence/mutant_000/cpp-build.log",
@@ -26,7 +26,7 @@
    "file": "daa/geometry.py",
    "description": "scalar tcpa sign flipped",
    "caught": true,
-   "pytest_summary": "1 failed, 3 passed in 0.42s"
+   "pytest_summary": "1 failed, 3 passed in 0.70s"
   },
   {
    "status": "caught",
@@ -43,8 +43,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 129 passed in 20.16s",
-   "seconds": 20.77,
+   "summary": "1 failed, 129 passed in 40.69s",
+   "seconds": 41.72,
    "junit": "mutation_evidence/mutant_001/pytest.xml",
    "log": "mutation_evidence/mutant_001/pytest.log",
    "build_log": "mutation_evidence/mutant_001/cpp-build.log",
@@ -54,7 +54,7 @@
    "file": "daa/geometry.py",
    "description": "vectorised CPA not clamped to t >= 0",
    "caught": true,
-   "pytest_summary": "1 failed, 129 passed in 20.16s"
+   "pytest_summary": "1 failed, 129 passed in 40.69s"
   },
   {
    "status": "caught",
@@ -71,8 +71,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 117 passed in 4.02s",
-   "seconds": 4.63,
+   "summary": "1 failed, 117 passed in 7.39s",
+   "seconds": 8.42,
    "junit": "mutation_evidence/mutant_002/pytest.xml",
    "log": "mutation_evidence/mutant_002/pytest.log",
    "build_log": "mutation_evidence/mutant_002/cpp-build.log",
@@ -82,7 +82,7 @@
    "file": "daa/geometry.py",
    "description": "scalar circle exit uses wrong root",
    "caught": true,
-   "pytest_summary": "1 failed, 117 passed in 4.02s"
+   "pytest_summary": "1 failed, 117 passed in 7.39s"
   },
   {
    "status": "caught",
@@ -99,8 +99,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 122 passed in 20.02s",
-   "seconds": 20.76,
+   "summary": "1 failed, 122 passed in 40.73s",
+   "seconds": 41.85,
    "junit": "mutation_evidence/mutant_003/pytest.xml",
    "log": "mutation_evidence/mutant_003/pytest.log",
    "build_log": "mutation_evidence/mutant_003/cpp-build.log",
@@ -110,7 +110,7 @@
    "file": "daa/geometry.py",
    "description": "vectorised tau_mod entry sign",
    "caught": true,
-   "pytest_summary": "1 failed, 122 passed in 20.02s"
+   "pytest_summary": "1 failed, 122 passed in 40.73s"
   },
   {
    "status": "caught",
@@ -122,13 +122,13 @@
     {
      "name": "tests.test_alerting::test_cpa_alerts_are_subset_of_wcv_alerts",
      "phase": "call",
-     "message": "assert False\n +  where False = <built-in method all of numpy.ndarray object at 0x758aeda3bb70>()\n +    where <built-in method all of numpy.ndarray object at 0x758aeda3bb70> = array([0, 0, 0, ..., 0, 0, 0], dtype=int8) >= array([0, 0, 0, ..., 0, 0, 0], dtype=int8).all"
+     "message": "assert False\n +  where False = <built-in method all of numpy.ndarray object at 0x7f49fe22fbd0>()\n +    where <built-in method all of numpy.ndarray object at 0x7f49fe22fbd0> = array([0, 0, 0, ..., 0, 0, 0], dtype=int8) >= array([0, 0, 0, ..., 0, 0, 0], dtype=int8).all"
     }
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 8 passed in 0.44s",
-   "seconds": 1.06,
+   "summary": "1 failed, 8 passed in 0.72s",
+   "seconds": 1.73,
    "junit": "mutation_evidence/mutant_004/pytest.xml",
    "log": "mutation_evidence/mutant_004/pytest.log",
    "build_log": "mutation_evidence/mutant_004/cpp-build.log",
@@ -138,7 +138,7 @@
    "file": "daa/geometry.py",
    "description": "vectorised vertical interval bound",
    "caught": true,
-   "pytest_summary": "1 failed, 8 passed in 0.44s"
+   "pytest_summary": "1 failed, 8 passed in 0.72s"
   },
   {
    "status": "caught",
@@ -155,8 +155,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 1 passed in 0.43s",
-   "seconds": 1.05,
+   "summary": "1 failed, 1 passed in 0.68s",
+   "seconds": 1.7,
    "junit": "mutation_evidence/mutant_005/pytest.xml",
    "log": "mutation_evidence/mutant_005/pytest.log",
    "build_log": "mutation_evidence/mutant_005/cpp-build.log",
@@ -166,7 +166,7 @@
    "file": "daa/geometry.py",
    "description": "lookahead time ignored",
    "caught": true,
-   "pytest_summary": "1 failed, 1 passed in 0.43s"
+   "pytest_summary": "1 failed, 1 passed in 0.68s"
   },
   {
    "status": "caught",
@@ -183,8 +183,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 3 passed in 0.43s",
-   "seconds": 1.06,
+   "summary": "1 failed, 3 passed in 0.70s",
+   "seconds": 1.72,
    "junit": "mutation_evidence/mutant_006/pytest.xml",
    "log": "mutation_evidence/mutant_006/pytest.log",
    "build_log": "mutation_evidence/mutant_006/cpp-build.log",
@@ -194,7 +194,7 @@
    "file": "daa/geometry.py",
    "description": "CPA time threshold doubled (vectorised)",
    "caught": true,
-   "pytest_summary": "1 failed, 3 passed in 0.43s"
+   "pytest_summary": "1 failed, 3 passed in 0.70s"
   },
   {
    "status": "caught",
@@ -206,13 +206,13 @@
     {
      "name": "tests.test_manoeuvres::test_manoeuvre_reduces_loss_on_small_set",
      "phase": "call",
-     "message": "assert 0 < (0.5 * 0)\n +  where 0 = <built-in method sum of numpy.ndarray object at 0x769c9fb3e190>()\n +    where <built-in method sum of numpy.ndarray object at 0x769c9fb3e190> = array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]).sum\n +      where array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]) = ClosedLoopResult(lowc=array([False, False, False, False, False, False, False, False, False,\\n       False, False, False...   [ 1.18658401e+04,  1.16344658e+02,  4.46680337e+02],\\n        [ 1.19253685e+04,  1.16050200e+02,  4.46479114e+02]]])).lowc\n +  and   0 = <built-in method sum of numpy.ndarray object at 0x769c9fb3c810>()\n +    where <built-in method sum of numpy.ndarray object at 0x769c9fb3c810> = array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]).sum\n +      where array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]) = ClosedLoopResult(lowc=array([False, False, False, False, False, False, False, False, False,\\n       False, False, False...   [ 1.18658401e+04,  1.16344658e+02,  4.46680337e+02],\\n        [ 1.19253685e+04,  1.16050200e+02,  4.46479114e+02]]])).lowc"
+     "message": "assert 0 < (0.5 * 0)\n +  where 0 = <built-in method sum of numpy.ndarray object at 0x7ff8f1d5a1f0>()\n +    where <built-in method sum of numpy.ndarray object at 0x7ff8f1d5a1f0> = array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]).sum\n +      where array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]) = ClosedLoopResult(lowc=array([False, False, False, False, False, False, False, False, False,\\n       False, False, False...   [ 1.18658401e+04,  1.16344658e+02,  4.46680337e+02],\\n        [ 1.19253685e+04,  1.16050200e+02,  4.46479114e+02]]])).lowc\n +  and   0 = <built-in method sum of numpy.ndarray object at 0x7ff8f1d58870>()\n +    where <built-in method sum of numpy.ndarray object at 0x7ff8f1d58870> = array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]).sum\n +      where array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]) = ClosedLoopResult(lowc=array([False, False, False, False, False, False, False, False, False,\\n       False, False, False...   [ 1.18658401e+04,  1.16344658e+02,  4.46680337e+02],\\n        [ 1.19253685e+04,  1.16050200e+02,  4.46479114e+02]]])).lowc"
     }
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 255 passed in 24.38s",
-   "seconds": 25.11,
+   "summary": "1 failed, 255 passed in 51.12s",
+   "seconds": 52.23,
    "junit": "mutation_evidence/mutant_007/pytest.xml",
    "log": "mutation_evidence/mutant_007/pytest.log",
    "build_log": "mutation_evidence/mutant_007/cpp-build.log",
@@ -222,7 +222,7 @@
    "file": "daa/geometry.py",
    "description": "loss onset takes last segment",
    "caught": true,
-   "pytest_summary": "1 failed, 255 passed in 24.38s"
+   "pytest_summary": "1 failed, 255 passed in 51.12s"
   },
   {
    "status": "caught",
@@ -239,8 +239,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 1 passed in 0.43s",
-   "seconds": 1.05,
+   "summary": "1 failed, 1 passed in 0.69s",
+   "seconds": 1.71,
    "junit": "mutation_evidence/mutant_008/pytest.xml",
    "log": "mutation_evidence/mutant_008/pytest.log",
    "build_log": "mutation_evidence/mutant_008/cpp-build.log",
@@ -250,7 +250,7 @@
    "file": "daa/alerting.py",
    "description": "tier index lost",
    "caught": true,
-   "pytest_summary": "1 failed, 1 passed in 0.43s"
+   "pytest_summary": "1 failed, 1 passed in 0.69s"
   },
   {
    "status": "caught",
@@ -262,13 +262,13 @@
     {
      "name": "tests.test_alerting::test_filter_identity_when_trivial",
      "phase": "call",
-     "message": "assert False\n +  where False = <built-in method all of numpy.ndarray object at 0x7e2bc6cf3210>()\n +    where <built-in method all of numpy.ndarray object at 0x7e2bc6cf3210> = array([[0, 0,...], dtype=int8) == array([[0, 2,...], dtype=int8)\n      Use -v to get more diff.all"
+     "message": "assert False\n +  where False = <built-in method all of numpy.ndarray object at 0x7f7f63ce3210>()\n +    where <built-in method all of numpy.ndarray object at 0x7f7f63ce3210> = array([[0, 0,...], dtype=int8) == array([[0, 2,...], dtype=int8)\n      Use -v to get more diff.all"
     }
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 4 passed in 0.42s",
-   "seconds": 1.03,
+   "summary": "1 failed, 4 passed in 0.70s",
+   "seconds": 1.73,
    "junit": "mutation_evidence/mutant_009/pytest.xml",
    "log": "mutation_evidence/mutant_009/pytest.log",
    "build_log": "mutation_evidence/mutant_009/cpp-build.log",
@@ -278,7 +278,7 @@
    "file": "daa/alerting.py",
    "description": "M-of-N off by one",
    "caught": true,
-   "pytest_summary": "1 failed, 4 passed in 0.42s"
+   "pytest_summary": "1 failed, 4 passed in 0.70s"
   },
   {
    "status": "caught",
@@ -290,13 +290,13 @@
     {
      "name": "tests.test_alerting::test_filter_identity_when_trivial",
      "phase": "call",
-     "message": "assert False\n +  where False = <built-in method all of numpy.ndarray object at 0x7f357d526d30>()\n +    where <built-in method all of numpy.ndarray object at 0x7f357d526d30> = array([[0, 2,...], dtype=int8) == array([[0, 2,...], dtype=int8)\n      Use -v to get more diff.all"
+     "message": "assert False\n +  where False = <built-in method all of numpy.ndarray object at 0x7fc5cdfced30>()\n +    where <built-in method all of numpy.ndarray object at 0x7fc5cdfced30> = array([[0, 2,...], dtype=int8) == array([[0, 2,...], dtype=int8)\n      Use -v to get more diff.all"
     }
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 4 passed in 0.42s",
-   "seconds": 1.03,
+   "summary": "1 failed, 4 passed in 0.70s",
+   "seconds": 1.71,
    "junit": "mutation_evidence/mutant_010/pytest.xml",
    "log": "mutation_evidence/mutant_010/pytest.log",
    "build_log": "mutation_evidence/mutant_010/cpp-build.log",
@@ -306,7 +306,7 @@
    "file": "daa/alerting.py",
    "description": "hold time off by one",
    "caught": true,
-   "pytest_summary": "1 failed, 4 passed in 0.42s"
+   "pytest_summary": "1 failed, 4 passed in 0.70s"
   },
   {
    "status": "caught",
@@ -323,8 +323,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 258 passed in 25.38s",
-   "seconds": 26.21,
+   "summary": "1 failed, 258 passed in 53.33s",
+   "seconds": 54.42,
    "junit": "mutation_evidence/mutant_011/pytest.xml",
    "log": "mutation_evidence/mutant_011/pytest.log",
    "build_log": "mutation_evidence/mutant_011/cpp-build.log",
@@ -334,7 +334,7 @@
    "file": "daa/metrics.py",
    "description": "Wilson half-width term dropped",
    "caught": true,
-   "pytest_summary": "1 failed, 258 passed in 25.38s"
+   "pytest_summary": "1 failed, 258 passed in 53.33s"
   },
   {
    "status": "caught",
@@ -351,8 +351,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 259 passed in 25.02s",
-   "seconds": 25.73,
+   "summary": "1 failed, 259 passed in 52.95s",
+   "seconds": 54.07,
    "junit": "mutation_evidence/mutant_012/pytest.xml",
    "log": "mutation_evidence/mutant_012/pytest.log",
    "build_log": "mutation_evidence/mutant_012/cpp-build.log",
@@ -362,7 +362,7 @@
    "file": "daa/metrics.py",
    "description": "required lead boundary",
    "caught": true,
-   "pytest_summary": "1 failed, 259 passed in 25.02s"
+   "pytest_summary": "1 failed, 259 passed in 52.95s"
   },
   {
    "status": "caught",
@@ -379,8 +379,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 260 passed in 25.22s",
-   "seconds": 25.97,
+   "summary": "1 failed, 260 passed in 52.55s",
+   "seconds": 53.68,
    "junit": "mutation_evidence/mutant_013/pytest.xml",
    "log": "mutation_evidence/mutant_013/pytest.log",
    "build_log": "mutation_evidence/mutant_013/cpp-build.log",
@@ -390,7 +390,7 @@
    "file": "daa/metrics.py",
    "description": "alerts after onset counted",
    "caught": true,
-   "pytest_summary": "1 failed, 260 passed in 25.22s"
+   "pytest_summary": "1 failed, 260 passed in 52.55s"
   },
   {
    "status": "caught",
@@ -402,13 +402,13 @@
     {
      "name": "tests.test_behavior_review::test_emergency_maximizes_feasible_predicted_separation[2500.0]",
      "phase": "call",
-     "message": "assert 1.177414841140247 == 0.7639015550045372 \u00b1 1.0e-12\n  comparison failed\n  Obtained: 1.177414841140247\n  Expected: 0.7639015550045372 \u00b1 1.0e-12"
+     "message": "assert 1.177414841140247 == 0.7639015550045373 \u00b1 1.0e-12\n  comparison failed\n  Obtained: 1.177414841140247\n  Expected: 0.7639015550045373 \u00b1 1.0e-12"
     }
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 67 passed in 1.41s",
-   "seconds": 2.11,
+   "summary": "1 failed, 67 passed in 2.71s",
+   "seconds": 3.84,
    "junit": "mutation_evidence/mutant_014/pytest.xml",
    "log": "mutation_evidence/mutant_014/pytest.log",
    "build_log": "mutation_evidence/mutant_014/cpp-build.log",
@@ -418,7 +418,7 @@
    "file": "daa/sim.py",
    "description": "turn rate limit doubled",
    "caught": true,
-   "pytest_summary": "1 failed, 67 passed in 1.41s"
+   "pytest_summary": "1 failed, 67 passed in 2.71s"
   },
   {
    "status": "caught",
@@ -435,8 +435,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 9 passed in 0.45s",
-   "seconds": 1.04,
+   "summary": "1 failed, 9 passed in 0.78s",
+   "seconds": 1.82,
    "junit": "mutation_evidence/mutant_015/pytest.xml",
    "log": "mutation_evidence/mutant_015/pytest.log",
    "build_log": "mutation_evidence/mutant_015/cpp-build.log",
@@ -446,7 +446,7 @@
    "file": "daa/sim.py",
    "description": "vertical acceleration unbounded",
    "caught": true,
-   "pytest_summary": "1 failed, 9 passed in 0.45s"
+   "pytest_summary": "1 failed, 9 passed in 0.78s"
   },
   {
    "status": "caught",
@@ -463,8 +463,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 254 passed in 23.10s",
-   "seconds": 23.85,
+   "summary": "1 failed, 254 passed in 48.81s",
+   "seconds": 49.94,
    "junit": "mutation_evidence/mutant_016/pytest.xml",
    "log": "mutation_evidence/mutant_016/pytest.log",
    "build_log": "mutation_evidence/mutant_016/cpp-build.log",
@@ -474,7 +474,7 @@
    "file": "daa/sim.py",
    "description": "left-turn preference",
    "caught": true,
-   "pytest_summary": "1 failed, 254 passed in 23.10s"
+   "pytest_summary": "1 failed, 254 passed in 48.81s"
   },
   {
    "status": "caught",
@@ -491,8 +491,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 36 passed in 0.58s",
-   "seconds": 1.17,
+   "summary": "1 failed, 36 passed in 1.08s",
+   "seconds": 2.12,
    "junit": "mutation_evidence/mutant_017/pytest.xml",
    "log": "mutation_evidence/mutant_017/pytest.log",
    "build_log": "mutation_evidence/mutant_017/cpp-build.log",
@@ -502,7 +502,7 @@
    "file": "daa/sim.py",
    "description": "altitude target floor ignored",
    "caught": true,
-   "pytest_summary": "1 failed, 36 passed in 0.58s"
+   "pytest_summary": "1 failed, 36 passed in 1.08s"
   },
   {
    "status": "caught",
@@ -514,13 +514,13 @@
     {
      "name": "tests.test_altitude_band::test_real_closed_loop_respects_band_rate_acceleration_and_response_delay[1.0-5.0-190.0-315.0]",
      "phase": "call",
-     "message": "assert False\n +  where False = <function array_equal at 0x7506265afb70>(array([[[  0.  ,   0.  , 190.  ],\\n        [ 60.  ,   0.  , 190.  ],\\n        [120.  ,   0.  , 187.55],\\n        [180.  ,   0.  , 182.65],\\n        [240.  ,   0.  , 177.65],\\n        [300.  ,   0.  , 172.65],\\n        [360.  ,   0.  , 167.65]]]), array([[[  0.,   0., 190.],\\n        [ 60.,   0., 190.],\\n        [120.,   0., 190.],\\n        [180.,   0., 190.],\\n        [240.,   0., 190.],\\n        [300.,   0., 190.],\\n        [360.,   0., 190.]]]))\n +    where <function array_equal at 0x7506265afb70> = np.array_equal"
+     "message": "assert False\n +  where False = <function array_equal at 0x7f280b9c3b30>(array([[[  0.  ,   0.  , 190.  ],\\n        [ 60.  ,   0.  , 190.  ],\\n        [120.  ,   0.  , 187.55],\\n        [180.  ,   0.  , 182.65],\\n        [240.  ,   0.  , 177.65],\\n        [300.  ,   0.  , 172.65],\\n        [360.  ,   0.  , 167.65]]]), array([[[  0.,   0., 190.],\\n        [ 60.,   0., 190.],\\n        [120.,   0., 190.],\\n        [180.,   0., 190.],\\n        [240.,   0., 190.],\\n        [300.,   0., 190.],\\n        [360.,   0., 190.]]]))\n +    where <function array_equal at 0x7f280b9c3b30> = np.array_equal"
     }
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 44 passed in 0.71s",
-   "seconds": 1.31,
+   "summary": "1 failed, 44 passed in 1.41s",
+   "seconds": 2.45,
    "junit": "mutation_evidence/mutant_018/pytest.xml",
    "log": "mutation_evidence/mutant_018/pytest.log",
    "build_log": "mutation_evidence/mutant_018/cpp-build.log",
@@ -530,7 +530,7 @@
    "file": "daa/sim.py",
    "description": "response delay ignored",
    "caught": true,
-   "pytest_summary": "1 failed, 44 passed in 0.71s"
+   "pytest_summary": "1 failed, 44 passed in 1.41s"
   },
   {
    "status": "caught",
@@ -547,8 +547,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 262 passed in 25.57s",
-   "seconds": 26.3,
+   "summary": "1 failed, 262 passed in 53.56s",
+   "seconds": 54.7,
    "junit": "mutation_evidence/mutant_019/pytest.xml",
    "log": "mutation_evidence/mutant_019/pytest.log",
    "build_log": "mutation_evidence/mutant_019/cpp-build.log",
@@ -558,7 +558,7 @@
    "file": "daa/sensors.py",
    "description": "alpha-beta gain formula",
    "caught": true,
-   "pytest_summary": "1 failed, 262 passed in 25.57s"
+   "pytest_summary": "1 failed, 262 passed in 53.56s"
   },
   {
    "status": "caught",
@@ -575,8 +575,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 263 passed in 25.04s",
-   "seconds": 25.75,
+   "summary": "1 failed, 263 passed in 53.14s",
+   "seconds": 54.29,
    "junit": "mutation_evidence/mutant_020/pytest.xml",
    "log": "mutation_evidence/mutant_020/pytest.log",
    "build_log": "mutation_evidence/mutant_020/cpp-build.log",
@@ -586,7 +586,7 @@
    "file": "daa/sensors.py",
    "description": "dropout recovery inverted",
    "caught": true,
-   "pytest_summary": "1 failed, 263 passed in 25.04s"
+   "pytest_summary": "1 failed, 263 passed in 53.14s"
   },
   {
    "status": "caught",
@@ -598,13 +598,13 @@
     {
      "name": "tests.test_manoeuvres::test_manoeuvre_reduces_loss_on_small_set",
      "phase": "call",
-     "message": "assert 0 < (0.5 * 0)\n +  where 0 = <built-in method sum of numpy.ndarray object at 0x779c8ccd16b0>()\n +    where <built-in method sum of numpy.ndarray object at 0x779c8ccd16b0> = array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]).sum\n +      where array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]) = ClosedLoopResult(lowc=array([False, False, False, False, False, False, False, False, False,\\n       False, False, False...   [ 1.24224815e+04,  1.16344658e+02,  4.27251278e+02],\\n        [ 1.24848071e+04,  1.16050200e+02,  4.27050056e+02]]])).lowc\n +  and   0 = <built-in method sum of numpy.ndarray object at 0x779c8ccd0ff0>()\n +    where <built-in method sum of numpy.ndarray object at 0x779c8ccd0ff0> = array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]).sum\n +      where array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]) = ClosedLoopResult(lowc=array([False, False, False, False, False, False, False, False, False,\\n       False, False, False...   [ 1.24224815e+04,  1.16344658e+02,  4.27251278e+02],\\n        [ 1.24848071e+04,  1.16050200e+02,  4.27050056e+02]]])).lowc"
+     "message": "assert 0 < (0.5 * 0)\n +  where 0 = <built-in method sum of numpy.ndarray object at 0x7f65ec9bd6b0>()\n +    where <built-in method sum of numpy.ndarray object at 0x7f65ec9bd6b0> = array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]).sum\n +      where array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]) = ClosedLoopResult(lowc=array([False, False, False, False, False, False, False, False, False,\\n       False, False, False...   [ 1.24224815e+04,  1.16344658e+02,  4.27251278e+02],\\n        [ 1.24848071e+04,  1.16050200e+02,  4.27050056e+02]]])).lowc\n +  and   0 = <built-in method sum of numpy.ndarray object at 0x7f65ec9bcff0>()\n +    where <built-in method sum of numpy.ndarray object at 0x7f65ec9bcff0> = array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]).sum\n +      where array([False, False, False, False, False, False, False, False, False,\\n       False, False, False, False, False, False,...False, False, False,\\n       False, False, False, False, False, False, False, False, False,\\n       False, False, False]) = ClosedLoopResult(lowc=array([False, False, False, False, False, False, False, False, False,\\n       False, False, False...   [ 1.24224815e+04,  1.16344658e+02,  4.27251278e+02],\\n        [ 1.24848071e+04,  1.16050200e+02,  4.27050056e+02]]])).lowc"
     }
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 255 passed in 21.01s",
-   "seconds": 21.74,
+   "summary": "1 failed, 255 passed in 43.72s",
+   "seconds": 44.92,
    "junit": "mutation_evidence/mutant_021/pytest.xml",
    "log": "mutation_evidence/mutant_021/pytest.log",
    "build_log": "mutation_evidence/mutant_021/cpp-build.log",
@@ -614,7 +614,7 @@
    "file": "daa/encounters.py",
    "description": "encounter back-propagation sign",
    "caught": true,
-   "pytest_summary": "1 failed, 255 passed in 21.01s"
+   "pytest_summary": "1 failed, 255 passed in 43.72s"
   },
   {
    "status": "caught",
@@ -631,8 +631,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 117 passed in 5.41s",
-   "seconds": 6.18,
+   "summary": "1 failed, 117 passed in 10.08s",
+   "seconds": 11.2,
    "junit": "mutation_evidence/mutant_022/pytest.xml",
    "log": "mutation_evidence/mutant_022/pytest.log",
    "build_log": "mutation_evidence/mutant_022/cpp-build.log",
@@ -642,7 +642,7 @@
    "file": "cpp/daa_core.hpp",
    "description": "C++ circle exit perturbed by 1e-9",
    "caught": true,
-   "pytest_summary": "1 failed, 117 passed in 5.41s"
+   "pytest_summary": "1 failed, 117 passed in 10.08s"
   },
   {
    "status": "caught",
@@ -659,8 +659,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 120 passed in 11.34s",
-   "seconds": 12.18,
+   "summary": "1 failed, 120 passed in 22.74s",
+   "seconds": 23.9,
    "junit": "mutation_evidence/mutant_023/pytest.xml",
    "log": "mutation_evidence/mutant_023/pytest.log",
    "build_log": "mutation_evidence/mutant_023/cpp-build.log",
@@ -670,7 +670,7 @@
    "file": "cpp/daa_core.hpp",
    "description": "C++ tier off by one",
    "caught": true,
-   "pytest_summary": "1 failed, 120 passed in 11.34s"
+   "pytest_summary": "1 failed, 120 passed in 22.74s"
   },
   {
    "status": "caught",
@@ -687,8 +687,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 120 passed in 11.76s",
-   "seconds": 12.58,
+   "summary": "1 failed, 120 passed in 22.76s",
+   "seconds": 23.88,
    "junit": "mutation_evidence/mutant_024/pytest.xml",
    "log": "mutation_evidence/mutant_024/pytest.log",
    "build_log": "mutation_evidence/mutant_024/cpp-build.log",
@@ -698,7 +698,7 @@
    "file": "cpp/daa_core.hpp",
    "description": "C++ CPA time boundary < instead of <=",
    "caught": true,
-   "pytest_summary": "1 failed, 120 passed in 11.76s"
+   "pytest_summary": "1 failed, 120 passed in 22.76s"
   },
   {
    "status": "caught",
@@ -715,8 +715,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 62 passed in 1.41s",
-   "seconds": 2.1,
+   "summary": "1 failed, 62 passed in 2.59s",
+   "seconds": 3.7,
    "junit": "mutation_evidence/mutant_025/pytest.xml",
    "log": "mutation_evidence/mutant_025/pytest.log",
    "build_log": "mutation_evidence/mutant_025/cpp-build.log",
@@ -726,7 +726,7 @@
    "file": "daa/sensors.py",
    "description": "noncooperative initial velocity leaks future report",
    "caught": true,
-   "pytest_summary": "1 failed, 62 passed in 1.41s"
+   "pytest_summary": "1 failed, 62 passed in 2.59s"
   },
   {
    "status": "caught",
@@ -738,13 +738,13 @@
     {
      "name": "tests.test_behavior_review::test_emergency_maximizes_feasible_predicted_separation[3000.0]",
      "phase": "call",
-     "message": "assert 1.0415150978919083 == 1.1783910907801753 \u00b1 1.0e-12\n  comparison failed\n  Obtained: 1.0415150978919083\n  Expected: 1.1783910907801753 \u00b1 1.0e-12"
+     "message": "assert 1.0415150978919083 == 1.1783910907801756 \u00b1 1.0e-12\n  comparison failed\n  Obtained: 1.0415150978919083\n  Expected: 1.1783910907801756 \u00b1 1.0e-12"
     }
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 68 passed in 1.54s",
-   "seconds": 2.2,
+   "summary": "1 failed, 68 passed in 2.83s",
+   "seconds": 3.94,
    "junit": "mutation_evidence/mutant_026/pytest.xml",
    "log": "mutation_evidence/mutant_026/pytest.log",
    "build_log": "mutation_evidence/mutant_026/cpp-build.log",
@@ -754,7 +754,7 @@
    "file": "daa/sim.py",
    "description": "emergency chooses cheapest clear instead of maximum separation",
    "caught": true,
-   "pytest_summary": "1 failed, 68 passed in 1.54s"
+   "pytest_summary": "1 failed, 68 passed in 2.83s"
   },
   {
    "status": "caught",
@@ -766,13 +766,13 @@
     {
      "name": "tests.test_behavior_review::test_generator_checks_nominal_altitude_through_full_horizon",
      "phase": "call",
-     "message": "AssertionError: assert False\n +  where False = <function all at 0x75f6e53473f0>(array([ 64.04712723, -20.52902328, 294.95916413]) >= 30.0)\n +    where <function all at 0x75f6e53473f0> = np.all\n +    and   array([ 64.04712723, -20.52902328, 294.95916413]) = <ufunc 'minimum'>(array([733.06341257, 710.19855227, 294.95916413]), array([ 64.04712723, -20.52902328, 298.71441094]))\n +      where <ufunc 'minimum'> = np.minimum"
+     "message": "AssertionError: assert False\n +  where False = <function all at 0x7fae8b146fb0>(array([ 64.04712723, -20.52902328, 294.95916413]) >= 30.0)\n +    where <function all at 0x7fae8b146fb0> = np.all\n +    and   array([ 64.04712723, -20.52902328, 294.95916413]) = <ufunc 'minimum'>(array([733.06341257, 710.19855227, 294.95916413]), array([ 64.04712723, -20.52902328, 298.71441094]))\n +      where <ufunc 'minimum'> = np.minimum"
     }
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 94 passed in 1.52s",
-   "seconds": 2.2,
+   "summary": "1 failed, 94 passed in 2.88s",
+   "seconds": 3.99,
    "junit": "mutation_evidence/mutant_027/pytest.xml",
    "log": "mutation_evidence/mutant_027/pytest.log",
    "build_log": "mutation_evidence/mutant_027/cpp-build.log",
@@ -782,7 +782,7 @@
    "file": "daa/encounters.py",
    "description": "generator altitude check stops before full horizon",
    "caught": true,
-   "pytest_summary": "1 failed, 94 passed in 1.52s"
+   "pytest_summary": "1 failed, 94 passed in 2.88s"
   },
   {
    "status": "caught",
@@ -799,8 +799,8 @@
    ],
    "reason": "test call failure",
    "returncode": 1,
-   "summary": "1 failed, 71 passed in 1.50s",
-   "seconds": 2.16,
+   "summary": "1 failed, 71 passed in 2.87s",
+   "seconds": 3.95,
    "junit": "mutation_evidence/mutant_028/pytest.xml",
    "log": "mutation_evidence/mutant_028/pytest.log",
    "build_log": "mutation_evidence/mutant_028/cpp-build.log",
@@ -810,7 +810,7 @@
    "file": "daa/metrics.py",
    "description": "paired metrics accept unequal input lengths",
    "caught": true,
-   "pytest_summary": "1 failed, 71 passed in 1.50s"
+   "pytest_summary": "1 failed, 71 passed in 2.87s"
   }
  ],
  "baseline": {
@@ -822,8 +822,8 @@
   "failure_cases": [],
   "reason": "all collected tests passed",
   "returncode": 0,
-  "summary": "292 passed in 37.80s",
-  "seconds": 39.42,
+  "summary": "292 passed in 67.77s (0:01:07)",
+  "seconds": 72.37,
   "junit": "mutation_evidence/baseline/pytest.xml",
   "log": "mutation_evidence/baseline/pytest.log",
   "build_log": "mutation_evidence/baseline/cpp-build.log",
@@ -879,7 +879,7 @@
   "requirements.txt": "9fc853af91c5b65b7f38088b846cf1d49aa80e09d530e5ac080872e8c40f5ee1",
   "scripts/check_archived_results.py": "c89242f9f1510ea1ad09989c16758b6b4fc137723cf92fef8a8238f26666c6bb",
   "scripts/check_no_local_paths.py": "6c877c84c1bdbd8e0f597db31954d1871eb3970a244e0302b46d806f16f329f1",
-  "scripts/make_readme.py": "85e4cf991ba7e50fa5090911763e693618520efcdfbcb87ad7529f900d0be08d",
+  "scripts/make_readme.py": "caa904a7cf61a705180ab88670a7abf7ff6b8dd8b4ea1d526893931f89c5aa63",
   "scripts/mutation_check.py": "2cdac6d62d9d3281aa49e9a54025ce274c21cf0cf249acc4352cf879599d6a4e",
   "scripts/run_eval.py": "af2a3a00c1c486979fbe8a3925049834367b442c6008476ca5e53fed06e4cb63",
   "tests/conftest.py": "1c1ca1a84aaed8e14807b633fbcdfc2bddaef9ded74c4355978800e0ccb57970",
@@ -904,97 +904,97 @@
  "status": "complete",
  "complete_full_matrix": true,
  "evidence_archive": "mutation_evidence.zip",
- "evidence_archive_sha256": "d7d2e80400b75e263cd7008cc1caf5048eed675c3bfd009285f5836f82163c80",
+ "evidence_archive_sha256": "6fc5ae4017503120e8f2b8298e5c741cfce5cce7e4a44a561dda9855310c1255",
  "evidence_member_sha256": {
   "mutation_evidence/baseline/cpp-build.log": "e6e72562393eaaed1c187e7be8414186e970aef3230dc1541db3fb6420ce6e1b",
-  "mutation_evidence/baseline/pytest.log": "62b47ad7c7af75bc493bee0ef4df1ffb876626677ed098b5606535318aac149f",
-  "mutation_evidence/baseline/pytest.xml": "8b9595433a0e5bcfc178856fe1b0332b25f9810e3243d6128bdccf7762d5b597",
+  "mutation_evidence/baseline/pytest.log": "f672362d651030a60a548b5ae047f67224eefd829584982b68bf54e26dce3588",
+  "mutation_evidence/baseline/pytest.xml": "b8dd74c586359d66831f47f401a104c70a1838fcd0578921ec0f658601b64815",
   "mutation_evidence/mutant_000/cpp-build.log": "6962057274793c7257962bc71c4f5b71e807a60d8d3a7f2e846551b83e583510",
-  "mutation_evidence/mutant_000/pytest.log": "e629889095eeb5fd61abbefdfad7f2f6a9abf843fb5b3f71322a3d8231a855cc",
-  "mutation_evidence/mutant_000/pytest.xml": "a6cf539806aa2f9963f298d7d404fa107b2dfa9abade1a48003620be31b1ba95",
+  "mutation_evidence/mutant_000/pytest.log": "97065bf92edb2778d4fb4876d0bd537b42caae12f784538805d486291b9c5abd",
+  "mutation_evidence/mutant_000/pytest.xml": "3e4f45a8e36e5483b5a53231cbe4540d359d2172dbf5e3c79be7d65917e5ef19",
   "mutation_evidence/mutant_001/cpp-build.log": "7fac8476b32f267a1a554fdff98196baaf86fba25ea61cf7dcaeaf2c663509c8",
-  "mutation_evidence/mutant_001/pytest.log": "376f4f459a49870aaa70b0d97328517b56120ce13a864d6f76cdc0bb2cba7c57",
-  "mutation_evidence/mutant_001/pytest.xml": "bbd7ffb83a7cee93b9c18ddfc0c362f32bd81e32971c5410e4a8031bf54d3b56",
+  "mutation_evidence/mutant_001/pytest.log": "83ecd437f2207567f2bbcf14d25ca07879e051d84609afe633bf6506fe2bdc4f",
+  "mutation_evidence/mutant_001/pytest.xml": "64543999367c4c1b9014303f5df674d98a535070115fe7e0b1f1ff982aafb08c",
   "mutation_evidence/mutant_002/cpp-build.log": "87d562be6c3c124f0692883dc5f7e581fe15fd44ac1107e6c4d49092cbefeaaa",
-  "mutation_evidence/mutant_002/pytest.log": "2a12fbda72a4b055678afe7d9c373fa5b618247dcb9023b4f61ad489ddab2a76",
-  "mutation_evidence/mutant_002/pytest.xml": "3e7c0b2aa49c1ad285274c7089aee330a05b296f94ee95a11693d9f614154ebc",
+  "mutation_evidence/mutant_002/pytest.log": "eaea8ab83748be8edbbf1382020dbfa0bc6c92855426e5bdb3eb05de0532f516",
+  "mutation_evidence/mutant_002/pytest.xml": "a492b4de0e763ebdf1b3c3902217972a48cf08f1bec6798b06f23422d137f63f",
   "mutation_evidence/mutant_003/cpp-build.log": "c22922d86501cd221de2562e1a0508322442c320a7c23cca16a2ec77917f9e85",
-  "mutation_evidence/mutant_003/pytest.log": "d528fde058854b3a64059fc8dd34c9a4f394b516d90094a28a6ddb4180f213b4",
-  "mutation_evidence/mutant_003/pytest.xml": "9925639d4932b668937363fd73bb706dfb8114765a052b7a04193361d360c95d",
+  "mutation_evidence/mutant_003/pytest.log": "de523e7968727df75254a0f9e82b1200b358a2cdc5e78395464f7866b24f431a",
+  "mutation_evidence/mutant_003/pytest.xml": "e71a7415d5c8006ae5524dc5688d5ab9b96702a77787691b78c37b0e3ab3b90b",
   "mutation_evidence/mutant_004/cpp-build.log": "0ea9e3cff6888aaafe9e121553fb3188e639703e736129a1117eb38ef62d4a65",
-  "mutation_evidence/mutant_004/pytest.log": "3afd31a7ea2f66a9abcdaca1fbf3adcdc7ee3d5f61c7c3faab618ea7b96679b7",
-  "mutation_evidence/mutant_004/pytest.xml": "3458124fac2456d956ab1616deb02abb23e397d97482d95d19655c4826beea8f",
+  "mutation_evidence/mutant_004/pytest.log": "6f64400d07d145b5ddd3177143dda1709542010986670a16201b04e799aad37d",
+  "mutation_evidence/mutant_004/pytest.xml": "85563e9893f4e4fdf92e596654e1fe7f8f65004873bda063cc8c5740c9dda82c",
   "mutation_evidence/mutant_005/cpp-build.log": "b0ad284088674a1cf8706745fe9784173da21e245a5cb1554c45c81829c2c539",
-  "mutation_evidence/mutant_005/pytest.log": "83bad5090769cef41d55dfde26d209121818f3169ed56009b0da2c680b98fb82",
-  "mutation_evidence/mutant_005/pytest.xml": "aeb092f66f79b09921656a51b573722dbafe4545669d3ac6a18b13e8a718775f",
+  "mutation_evidence/mutant_005/pytest.log": "792757a83d41747677e63b64998c72574c4a2a8caf8a2422b3c1799f37a50ce9",
+  "mutation_evidence/mutant_005/pytest.xml": "e601d64e2c030f96965b9f9812f451edf18af118d3dc88a692720f230e5fcc77",
   "mutation_evidence/mutant_006/cpp-build.log": "a2475e37fdc131405f76c6960c706590ae2b715a670eba66e7624609e005d97c",
-  "mutation_evidence/mutant_006/pytest.log": "0b8ce3fbc39ef78ccbf0e080745977312a1993e9d30083f54f030b4275cf2c18",
-  "mutation_evidence/mutant_006/pytest.xml": "8d571d57d04cc1a39055d27c75f24763b54a5ba3ba263530af2aa82247291af2",
+  "mutation_evidence/mutant_006/pytest.log": "ffffa561c714959f4a838a4cee9f3d22262bc5ae4ead20cc5371a9d0691b102b",
+  "mutation_evidence/mutant_006/pytest.xml": "adb89119f6da23f84cd9efe9e57084325ecc56f2247e38fcb6a60918c1d214ad",
   "mutation_evidence/mutant_007/cpp-build.log": "dadd5f20d8e50600ce04af810ef7266acf002d3098cfc894bede501dc1a74e94",
-  "mutation_evidence/mutant_007/pytest.log": "8326c016ea7449db79e2d05a0ee6b339066b7cbde5a58159996c06f9ac475c87",
-  "mutation_evidence/mutant_007/pytest.xml": "5a50b7e302c67e0416331c47980e39cdd2d2a5b97bef6b1b2341f98d2a7fe9fc",
+  "mutation_evidence/mutant_007/pytest.log": "e631eac2f03c6d209b5c92a6b1145e8696fccbe32cf022e2661a5205f9a1114c",
+  "mutation_evidence/mutant_007/pytest.xml": "fdd6183ee8fbcaaa81eaa6cb73179be4840487b9ec39e6fb1b00ee9ecce80d1b",
   "mutation_evidence/mutant_008/cpp-build.log": "2b86916df39aa2fe1e85d3f3823551fb35bd96c5eedd7ccafd782b350ea46fcc",
-  "mutation_evidence/mutant_008/pytest.log": "3eed7de22bbfce83337049a5594909edeef9848923b86a537d5c0de02303c8ab",
-  "mutation_evidence/mutant_008/pytest.xml": "b3762191745ee2976ed2b270fe9283e3036aa3b5098330645a4ca0787d437267",
+  "mutation_evidence/mutant_008/pytest.log": "f7df5e56e9a8be6a5f439609540b858ac746ee65ab7d9012bd0276fea15f54b3",
+  "mutation_evidence/mutant_008/pytest.xml": "8f518c71a1c76044a590ea0d28f0213f3fd620d4771b6640a41ad76e7672baa2",
   "mutation_evidence/mutant_009/cpp-build.log": "83ed34541e53c79f9eb4e17f9f2f5b719cb068fab717fd0af44f73f8bf488a46",
-  "mutation_evidence/mutant_009/pytest.log": "ea25c21b11d549aac8076f9d064da4c390f1587b9c046831973d2c21f2fa8326",
-  "mutation_evidence/mutant_009/pytest.xml": "55f3f414c95dab96340877ae5ceedc73f6f971c9b30ee0d101a37cb06a9be278",
+  "mutation_evidence/mutant_009/pytest.log": "0737f269c97119a81d8d5882681f5ce92b1097c866c994f491bbab2543a3dfeb",
+  "mutation_evidence/mutant_009/pytest.xml": "d51e2b56c9c6bb286a095318291426f46503ea514af0184f0f3c7c94096a7c96",
   "mutation_evidence/mutant_010/cpp-build.log": "ef99f43989dc7a47af594809b8f7b78996381f39efdf2e2b1301f1ca2c50b1e7",
-  "mutation_evidence/mutant_010/pytest.log": "7c257e077cf18899b9d0279d6db8c7919897caa834096117128c9e0091b2729c",
-  "mutation_evidence/mutant_010/pytest.xml": "41454442c37336a0f9fdd39ab6233a5a052f770c831c656a3c7ae49e817bcc39",
+  "mutation_evidence/mutant_010/pytest.log": "f8f891965885387af2f35990191e147f642315d7bdc1cdd2d93cfd1afedd70e1",
+  "mutation_evidence/mutant_010/pytest.xml": "cfa8d0857459335949fef007018ca90ac810e635f4ca091567bf949bcbbbbfa8",
   "mutation_evidence/mutant_011/cpp-build.log": "06eb2f8cf7c5b77e8364475c166893e07acc66cb5d905d99e4eada39a0ee9b8d",
-  "mutation_evidence/mutant_011/pytest.log": "72d1dd2515a7f1dfe7d2b6f9fd72dc72a6677ecade2b066dbf43f3e069e40a82",
-  "mutation_evidence/mutant_011/pytest.xml": "d3c2622193f6f8e5f9bf9ba77b7ee0bc87256136ec8fbf7490089bbac1252812",
+  "mutation_evidence/mutant_011/pytest.log": "ec397240c12abca7fd98e481b9599a66ac702bc39d2273fb2579da185fbe1882",
+  "mutation_evidence/mutant_011/pytest.xml": "652ade05317179d69c417806d45bcb13d3b4ec1ae631ef455e151b9a0c2e1965",
   "mutation_evidence/mutant_012/cpp-build.log": "574ef26ce97db4695c0d4d39f38c4b4924d6c5ee7808a6a0ba489546c5cf52f5",
-  "mutation_evidence/mutant_012/pytest.log": "2d3725f96f9a9255ccd5fe2a961636b3d80f4f6ac471bd8eba3ef079c4523817",
-  "mutation_evidence/mutant_012/pytest.xml": "37b4d8a79cd763f4ef699fc51a614061fe887f94be164c454f70f3ff0960e264",
+  "mutation_evidence/mutant_012/pytest.log": "10eee3e6ab0b0b7e3bed69d1fd669d043906de45d9b214b12bff83531f68d8ee",
+  "mutation_evidence/mutant_012/pytest.xml": "02da52179e1449f1bde569dbf6a802f86147296058d55cb39f256c8cf80f187e",
   "mutation_evidence/mutant_013/cpp-build.log": "2153d4f9542547ecf9944c9d4527a34c1012797658841bcd6c06128bdcf98b42",
-  "mutation_evidence/mutant_013/pytest.log": "1059603a7cf52254dd14da2d2f5c5bd4ecffc39ed82197027b4e3a950015a8ae",
-  "mutation_evidence/mutant_013/pytest.xml": "a3796e1a7ec3cee507653988ed6d6cd9b50d30b8174bd7b7af6afb06ff035102",
+  "mutation_evidence/mutant_013/pytest.log": "6840277a44dda31ca58be5df051f9ca2df6c4e88ec4db6a1500f9a77b788e84d",
+  "mutation_evidence/mutant_013/pytest.xml": "514c55a93a613568b04d9d862fc13864f07d2a9e0469f425689a0c99adbe25ec",
   "mutation_evidence/mutant_014/cpp-build.log": "ffd18b5b71326c32ef97697cecb2bb6dfc00d8447aece667407b8e3269c4d358",
-  "mutation_evidence/mutant_014/pytest.log": "839a109ee74e5a613c125576809d5fc003bbf1c5a1758302158aa65fff0d2353",
-  "mutation_evidence/mutant_014/pytest.xml": "c18499249a478762ba67a302255d663ba338b847bc1248239e9ca7e4e2be98dd",
+  "mutation_evidence/mutant_014/pytest.log": "83b152976bcdcad0f03e8c2f3d6e54a19a4a23ef82622e7b044038ca98a08f05",
+  "mutation_evidence/mutant_014/pytest.xml": "a70ecd04ef0e41ce7685be048bd52a16f7285dea02727f30eaa24185705f833c",
   "mutation_evidence/mutant_015/cpp-build.log": "ae96ddc56edc08a37ea74a7d29dfeee53ff3c23b531b52fcd95ff22eff10aaa3",
-  "mutation_evidence/mutant_015/pytest.log": "e91418a79f97bcc9d576919776dbef6c24149fc15396d786c6850d60236fa55b",
-  "mutation_evidence/mutant_015/pytest.xml": "f21b687cd2c543c705d12cc05b050bfd74c4add7b310117f6a766a4f62e5138e",
+  "mutation_evidence/mutant_015/pytest.log": "7832b17635e9f3c832128dfc75762dc172c57c247b19778ccb9e7c2b383a00f3",
+  "mutation_evidence/mutant_015/pytest.xml": "e0b18983a909ecfb5a74ee4567137aa35f81a2704584c3ec6da0b19e93e69db6",
   "mutation_evidence/mutant_016/cpp-build.log": "4ebb78479c1cf81776e64aed07e1dd0824bb6fac2f83fac9004ffefdfe34c187",
-  "mutation_evidence/mutant_016/pytest.log": "480088beb3045bdf46f0cce284d440d99fa11d17bbd6cbe25ceb59fd8827ad2c",
-  "mutation_evidence/mutant_016/pytest.xml": "d1ba930a7bc3ed4c26d993707a77b4ff803dcd3fca4a4bd6a79dd1a3dfbcf13c",
+  "mutation_evidence/mutant_016/pytest.log": "d5438fb30e86d266bb4ca8ff3fc8394ac52d85c055853f02d8bc09faace77ac2",
+  "mutation_evidence/mutant_016/pytest.xml": "45b1ecb85b15b9617530caac006deb4fd8d93c9d2aae25ece91040cde2df62b0",
   "mutation_evidence/mutant_017/cpp-build.log": "1596f5255a1b53cebd7202f0db4bd456bb8c03ebadbc418f06bd9db267d21bfa",
-  "mutation_evidence/mutant_017/pytest.log": "cc079f674eb144176174e253f7f30d478ac67b6bdf02c98bfbf55fd3f0eaeadc",
-  "mutation_evidence/mutant_017/pytest.xml": "6f907fc4e58ea25ddbd5c4ce8c7ee7b807aa567bc7bf3ef25692d15c9658fb71",
+  "mutation_evidence/mutant_017/pytest.log": "2b66cb00906bad9d8932c7d4e98dafb1efb603b61115498d8b36c59f2c32ba02",
+  "mutation_evidence/mutant_017/pytest.xml": "70c48a488b3fb0fd3e32d938f929ba2fa0f9e85e13495a4b78c9bec437e9cab7",
   "mutation_evidence/mutant_018/cpp-build.log": "50e544f398e8ac8c0d23d0d89f7c0cd35037bb83dec77ec92ea7966a973f2a75",
-  "mutation_evidence/mutant_018/pytest.log": "a9e2ef6ff730a43352986d048b0e206a015959997bda91aeb51fc47a9f9e311e",
-  "mutation_evidence/mutant_018/pytest.xml": "e77e05e86f143ae4ad8be9b947e74be2490554ba604483ccb90ad5a26b023b0a",
+  "mutation_evidence/mutant_018/pytest.log": "f9d85570c768a4692230719e63f2ef03bcd66b1bd23650cabafefab0577b667d",
+  "mutation_evidence/mutant_018/pytest.xml": "64804d326754217c5af86fc20028c238ed458963f9519013db111b058f30baec",
   "mutation_evidence/mutant_019/cpp-build.log": "d4feb73fbb424dcd4d9ccb2405c35b698f43cc78e8dda60270e1d821343fe7bc",
-  "mutation_evidence/mutant_019/pytest.log": "f8170c5e2d248f0d203c18e57343384b5f81105409aeb0aeb2b1091cc919f0ba",
-  "mutation_evidence/mutant_019/pytest.xml": "a6087b583aec0df10198a2ffc2c1a2f9fdf511095cc5e558ffbb12384c6b82e1",
+  "mutation_evidence/mutant_019/pytest.log": "b9e0678955d041743b015a05bd0f52f593f3b75be58a9208117afd1fc0f17c80",
+  "mutation_evidence/mutant_019/pytest.xml": "57a1a4d90a0bf8aba1dcc74b940cfdb2bc85c2e72f73980ac7abfb7395642d0b",
   "mutation_evidence/mutant_020/cpp-build.log": "d1d4caed38d0f355842777d01a6b28c696215477388ab46b67044250dc741333",
-  "mutation_evidence/mutant_020/pytest.log": "2592fde7059ba5e0de69eb21ffa9d7c55fe613915e1bb78b8064c55d5ba47522",
-  "mutation_evidence/mutant_020/pytest.xml": "d9a7b27185fe1836508e60214b8635e20b797b3f99dcdf79dfd31fe661201cd2",
+  "mutation_evidence/mutant_020/pytest.log": "ca8eaca357066ff893211cb736df4f2b37c68da5b9b66b8de35ca9f650d3eaeb",
+  "mutation_evidence/mutant_020/pytest.xml": "787335b46ed6f515d8fc2c81e8f428c86de63189875fd070fab5a5fa29795d3a",
   "mutation_evidence/mutant_021/cpp-build.log": "31e8f9f538a84f5f8703cceee22ab04cb0dd3f29833189e27ca46ffcf0f18acb",
-  "mutation_evidence/mutant_021/pytest.log": "1c529e45882a2a2be58664bce856a8f6d87bcba6d63a4cc3ee9bdd098acaa2d0",
-  "mutation_evidence/mutant_021/pytest.xml": "ce44b3a130deb45c03b0ea09a9a0ed1269e255173d753c4be7b5e73851e2fff5",
+  "mutation_evidence/mutant_021/pytest.log": "98b84bfb71c5b6db8794b38441fdc7387d7226762f00093157771c73383f9f9c",
+  "mutation_evidence/mutant_021/pytest.xml": "91af96ec0e3c9b6be1f9cecd8d78a30e161cf691abf229315c8dbecb8d7cd4f6",
   "mutation_evidence/mutant_022/cpp-build.log": "a01e513ca7a61b5cdf62345e35f717b3634cf8f87c69f3d218f4119b5facd3f3",
-  "mutation_evidence/mutant_022/pytest.log": "b9bee8606a3880ed909234654862cf86c302bafb4a50c753c62129d3fe7c959b",
-  "mutation_evidence/mutant_022/pytest.xml": "5c60ff3ac04803aceaec596005df42b7c231635a14b7fec83ed71e09e1964557",
+  "mutation_evidence/mutant_022/pytest.log": "4babacca4d555e950c993ba5f808ca86023350ddb96b103af086c5b3dfc99cd5",
+  "mutation_evidence/mutant_022/pytest.xml": "4fc80813b42df5cecbed7e7273e5ef60c98b76aaeb283ece8f17db1a5c841cf6",
   "mutation_evidence/mutant_023/cpp-build.log": "27c2112d97aeeba2f1d400e141a14fd0d02655121051949cf849da0c0694c0e2",
-  "mutation_evidence/mutant_023/pytest.log": "c0473a23c8f3df00cd37b18f20006145c54c5118a2fdc67e223ea3fbaf5f11e4",
-  "mutation_evidence/mutant_023/pytest.xml": "eb33526963418da4e1fe0bd4085ac8cbd11d512de099f17c823f1e2f1458e76d",
+  "mutation_evidence/mutant_023/pytest.log": "28d8ecd407190c66b35eaab1ee756aa0f7dd32c490028fae2738cd03632813a4",
+  "mutation_evidence/mutant_023/pytest.xml": "90fa4323b65368a7b0bf2953b1e2a58e51701ac91ab6b2417d54cc5282ef7d61",
   "mutation_evidence/mutant_024/cpp-build.log": "6704950ceb331dee6d9129bfecd7c3c1d247eadac7c20f27d027dc3956d1b47f",
-  "mutation_evidence/mutant_024/pytest.log": "d1029ed5817e625da10a700796e7a36e6a2653234e1e178d8d795f771f730867",
-  "mutation_evidence/mutant_024/pytest.xml": "a690fd69df0bc8f03f9e0a7eb8629bd7484916167aec9d390d0cd3f34d04a517",
+  "mutation_evidence/mutant_024/pytest.log": "5775639ba060c2f2cf851ae4f4b0a6d81a03f1f69b66989b3a16cd17bfdaa0e6",
+  "mutation_evidence/mutant_024/pytest.xml": "ddf2dbce72b4fed5c68bfeb2dfb0d1e1d3b5a3fd3ff40fb2731a16ca15beded9",
   "mutation_evidence/mutant_025/cpp-build.log": "fec50bfaa126e8b5fe4ed8314b2f3620352fc6d5a646435abf360e9afa5f68ca",
-  "mutation_evidence/mutant_025/pytest.log": "a84aa13848fe7939d19fa93dd031ab8463993374db261723a0c0f0e351ded49d",
-  "mutation_evidence/mutant_025/pytest.xml": "dddd7a3ff0ede6ffeaecee89e18008d1a2ed01a7a7a873b0d912082d7f90e14d",
+  "mutation_evidence/mutant_025/pytest.log": "04186d485d48859dfd1ec73cde31e3d7767c51249c3288741f0de2d80441bfc7",
+  "mutation_evidence/mutant_025/pytest.xml": "b030ca075c41f5b9c70cb9cc5399b91cdce642772694d5d9247c8def164fa499",
   "mutation_evidence/mutant_026/cpp-build.log": "9842c51e3cdcac5131c5876e97d34bed6b42d1b4c9e02957d4bf9658e4cd86f9",
-  "mutation_evidence/mutant_026/pytest.log": "7461de50c1c96ad97ce5427c9ccf9bc238d82589e73194cedae6c6db03e197a3",
-  "mutation_evidence/mutant_026/pytest.xml": "59fe959d925064e05620c4741c41ba25aee32def61df8f004a0056df2ed64dc8",
+  "mutation_evidence/mutant_026/pytest.log": "2a7e2c25de23efb9fecc5906b4f8cc633bc8ba6cddb9f6ee2ac9b3dcd6c07529",
+  "mutation_evidence/mutant_026/pytest.xml": "ae7e10311403ac26d4ad44b38b52b3f4ce1bea029a66a66d4fbb28912622024d",
   "mutation_evidence/mutant_027/cpp-build.log": "389ca2e83c213790941f7a28903a38f975d72a2fb65c16c1f16368ad77114d41",
-  "mutation_evidence/mutant_027/pytest.log": "9131d7329e1358726ffd8ceaf7a07c68248aa7c742a934b682930581b833d7f9",
-  "mutation_evidence/mutant_027/pytest.xml": "d6955a791bb64c4282f216451f60bb2e67d12dde4fa960588e8df61e01516879",
+  "mutation_evidence/mutant_027/pytest.log": "af5f80fff190e89d2f6a18fc7f259c555682ce933e14d1c5f5d5850d6bd72e32",
+  "mutation_evidence/mutant_027/pytest.xml": "099b2e85d1fc89e68084d80a2531d7579da6b4c8b11948880aef912ecf6b2071",
   "mutation_evidence/mutant_028/cpp-build.log": "15efd6c158b03ec3ddae91ac44ad4eadb110a32b0d6f861e2a6becdaa205ccf6",
-  "mutation_evidence/mutant_028/pytest.log": "0c5adc27b9be7dd8a8226d4b061f9b27beeee397cb621df1904c037c003986a9",
-  "mutation_evidence/mutant_028/pytest.xml": "0f08c7f779be461f37ccc9789c57013a742263aedaae9b3d9421431fdd798804"
+  "mutation_evidence/mutant_028/pytest.log": "8b4e1284a2a683f07b7b6e4e490f6ba0e0038d350f2010bd288d3486e9194dc1",
+  "mutation_evidence/mutant_028/pytest.xml": "c50f2f2afd715c29e48679def583075d03e8ea613040ed4097257930498e5400"
  }
 }
