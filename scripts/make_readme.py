@@ -253,8 +253,11 @@ def render_tldr(res):
     ml = _paired(res, "nominal", "wcv", "cpa", "missed_or_late")["diff"]
     nu = _paired(res, "nominal", "wcv", "cpa", "nuisance")["diff"]
     none = _closed(res, "nominal", None, "none")["lowc"]
-    best = min((r for r in res["closed_loop"] if r["condition"] == "nominal" and r["policy"] != "none"),
-               key=lambda r: r["lowc"]["p"])
+    avoid = [r for r in res["closed_loop"] if r["condition"] == "nominal" and r["policy"] != "none"]
+    best = min(r["lowc"]["k"] for r in avoid)
+    best_rows = [r for r in avoid if r["lowc"]["k"] == best]  # name every tied configuration
+    best_names = ("tied: " if len(best_rows) > 1 else "") + "; ".join(
+        f"{NAMES[r['strategy']]} + {r['policy']}" for r in best_rows)
     turn, straight = (_class(res, "wcv", "intruder_turn", v) for v in ("turning", "straight"))
     delay = {(d["policy"], d["delay"]): d["lowc"] for d in res["delay_sensitivity"]}
     mut = res.get("_mutation")
@@ -270,9 +273,10 @@ def render_tldr(res):
          f"[{-100 * ml['hi']:.1f}, {-100 * ml['lo']:.1f}] versus CPA thresholds, at the cost of "
          f"{100 * nu['diff']:+.1f} points of nuisance alerts.",
          f"- With avoidance, loss of well clear falls from {100 * none['p']:.1f}% (no manoeuvre) to "
-         f"{100 * best['lowc']['p']:.1f}% at best ({NAMES[best['strategy']]} + {best['policy']}).",
-         f"- Unannounced intruder turns are the main failure mode: WCV misses or is late on "
-         f"{100 * turn['p']:.1f}% of hazardous turning encounters versus {100 * straight['p']:.1f}% of straight ones.",
+         f"{100 * best_rows[0]['lowc']['p']:.1f}% at best ({best_names}).",
+         f"- Unannounced intruder turns are the hardest class: WCV misses or is late on "
+         f"{100 * turn['p']:.1f}% of hazardous turning encounters ({turn['k']} of {turn['n']}) versus "
+         f"{100 * straight['p']:.1f}% of straight ones ({straight['k']} of {straight['n']}).",
          f"- Response delay matters: WCV + heading loses well clear in {100 * delay[('heading', 5.0)]['p']:.1f}% "
          f"of encounters at 5 s and {100 * delay[('heading', 20.0)]['p']:.1f}% at 20 s.",
          "",

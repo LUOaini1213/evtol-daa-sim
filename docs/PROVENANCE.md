@@ -36,8 +36,9 @@ temp folder.
 The October 2026 reliability review fixed tangency cancellation, future-report
 leakage at tracker initialisation, emergency candidate selection, full-horizon
 altitude screening, paired-input validation and Unicode MSVC builds. Its
-6,000-encounter run and 29-case mutation gate are kept, byte for byte, in
-`docs/historical/0e85663/`. Earlier results remain in commit
+6,000-encounter run and 29-case mutation gate are kept in `docs/historical/0e85663/`
+with unchanged content (JSON/CSV line endings are now LF; figures are byte-identical).
+Earlier results remain in commit
 `3162ee8874f53e9970e1bfe4b4a8fdab32b2a3b7`. Changed sampling eligibility changes
 the accepted encounters and later random draws, so old and new encounter indices
 must not be paired even though the seed is the same. The `3162ee8` run also used

@@ -5,8 +5,8 @@ mutation gate of
 [source `0e8566360e02e7d2c5afb45018578ea80c05f13a`](https://github.com/LUOaini1213/evtol-daa-sim/tree/0e8566360e02e7d2c5afb45018578ea80c05f13a),
 before the commanded-altitude correction described in
 [ALTITUDE_CONSTRAINTS.md](../ALTITUDE_CONSTRAINTS.md). The README tables now come
-from a fresh run of the current controller; these files are kept byte-for-byte so
-the two can be compared.
+from a fresh run of the current controller; these files keep their content
+(only JSON/CSV line endings were normalised to LF) so the two can be compared.
 
 | file | what it is |
 |---|---|

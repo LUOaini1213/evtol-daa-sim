@@ -11,8 +11,8 @@ and none of the encounter data comes from real traffic.
 **Found** (nominal surveillance, filtered alerts, this synthetic setup only):
 
 - Well-clear (WCV) alerting cuts missed-or-late alerts by 7.6 points [6.0, 9.3] versus CPA thresholds, at the cost of +4.4 points of nuisance alerts.
-- With avoidance, loss of well clear falls from 21.2% (no manoeuvre) to 0.3% at best (WCV + tau_mod 20 s + vertical).
-- Unannounced intruder turns are the main failure mode: WCV misses or is late on 29.6% of hazardous turning encounters versus 10.1% of straight ones.
+- With avoidance, loss of well clear falls from 21.2% (no manoeuvre) to 0.3% at best (tied: WCV + tau_mod 20 s + vertical; WCV + tau_mod 20 s + combined).
+- Unannounced intruder turns are the hardest class: WCV misses or is late on 29.6% of hazardous turning encounters (66 of 223) versus 10.1% of straight ones (106 of 1047).
 - Response delay matters: WCV + heading loses well clear in 0.7% of encounters at 5 s and 3.4% at 20 s.
 
 **Limits:** encounters are synthetic and not fitted to traffic data; point-mass kinematics; single intruder that never manoeuvres in response; gusts are not bounded; this is not DAIDALUS and DO-365 compliance was not assessed.

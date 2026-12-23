@@ -56,5 +56,5 @@
    "tests/test_mutation_runner.py": "LF"
   }
  },
- "notice": "Frozen old evaluation and mutation gate. LF/CRLF variants reconstruct the raw bytes recorded by their separate runs; all historical fingerprints and results stay unchanged. The older first-run mutation report is byte-preserved only. Moved to docs/historical/ on 2026-11-03 (bytes unchanged). The mutation evidence ZIP is read from the source commit's Git object, not from the working tree, because its logs contain absolute local paths of the machine that ran the gate."
+ "notice": "Frozen old evaluation and mutation gate. LF/CRLF variants reconstruct the raw bytes recorded by their separate runs; all historical fingerprints and results stay unchanged. The older first-run mutation report is byte-preserved only. Moved to docs/historical/ on 2026-11-03 (content unchanged; JSON/CSV line endings are now LF). The mutation evidence ZIP is read from the source commit's Git object, not from the working tree, because its logs contain absolute local paths of the machine that ran the gate."
 }
